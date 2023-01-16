@@ -18,7 +18,7 @@
 
 #### Day 3 - January 18
 * Continue and complete the basic work from the previous day - **ALL**
-* Main chat screen and private chat (frontend)- ***Diego / Evgenii*
+* Main chat screen and private chat (frontend)- ***Diego / Evgenii**
 * Finalize views, JSON responses - **Matthew**
 
 
@@ -44,7 +44,8 @@
 
 #### Day 7 - January 22
 * Continue and complete the basic work from the previous day - **ALL**
-* Review all frontend part - **Diego**
+* A home/calendar for a logged in user - **Diego / Evgenii**
+* Review all frontend parts - **Diego**
 
 
 
