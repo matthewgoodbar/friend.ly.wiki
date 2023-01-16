@@ -11,7 +11,7 @@
 
 #### Day 2 - January 17
 * Continue and complete the basic work from the previous day - **ALL**
-* Splash page and user auth forms frontend - **Diego / Evgenii**
+* Splash page, user Profile page, and user auth forms frontend - **Diego / Evgenii**
 * AWS setup **Diego**
 * Backend  API routes, models - **Matthew**
 
@@ -25,20 +25,26 @@
 #### Day 4 - January 19
 * Continue and complete the basic work from the previous day - **ALL**
 * Sorting group chats daily. Server processing - **Matthew**
+* User Interests page (frontend) - **Diego**
+
 
 
 #### Day 5 - January 20
 * Continue and complete the basic work from the previous day - **ALL**
 * Collaboration on WebSockets, front and back - **Matthew / Marcos**
+* API popup section (frontend) - **Diego**
 
 
 #### Day 6 - January 21
 * Continue and complete the basic work from the previous day - **ALL**
 * Final integration and testing backend and frontend - **Matthew**
+* Finalize messaging(chat) screen (frontend) - **Diego / Evgenii**
+
 
 
 #### Day 7 - January 22
 * Continue and complete the basic work from the previous day - **ALL**
+* Review all frontend part - **Diego**
 
 
 
