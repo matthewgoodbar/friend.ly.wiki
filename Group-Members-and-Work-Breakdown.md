@@ -20,7 +20,8 @@
 #### Day 3 - January 18
 * Continue and complete the basic work from the previous day - **ALL**
 * Main chat screen and private chat (frontend)- **Diego / Evgenii**
-* Finalize views, JSON responses - **Matthew / Vivian**
+* Finalize views, JSON responses - **Matthew**
+* Yelp API connect (frontend) - **Vivian**
 * Logged-in users could DM each other in "chat" (part of WebSockets) - ***Marcos**
 
 
@@ -34,7 +35,7 @@
 #### Day 5 - January 20
 * Continue and complete the basic work from the previous day - **ALL**
 * Collaboration on WebSockets, front and back - **Matthew / Marcos**
-* API popup section (frontend) - **Diego / Evegenii**
+* API popup section (frontend) - **Diego / Evgenii**
 
 
 #### Day 6 - January 21
