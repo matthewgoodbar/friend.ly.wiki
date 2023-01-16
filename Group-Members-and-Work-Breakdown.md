@@ -11,6 +11,10 @@
 
 #### Day 2 - January 17
 * Continue and complete the basic work from the previous day - **ALL**
+* Splash page and user auth forms frontend - **Diego / Evgenii**
+* AWS setup **Die**
+* Backend routes, models - **Matthew**
+
 
 
 #### Day 3 - January 18
