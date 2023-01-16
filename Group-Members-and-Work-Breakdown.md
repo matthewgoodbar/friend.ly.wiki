@@ -14,12 +14,14 @@
 * Splash page, user Profile page, and user auth forms frontend - **Diego / Evgenii**
 * AWS setup **Diego**
 * Backend  API routes, models - **Matthew**
+* Registered users could enter chat and start chatting and be able to see previous messages v1 - **Marcos**
 
 
 #### Day 3 - January 18
 * Continue and complete the basic work from the previous day - **ALL**
 * Main chat screen and private chat (frontend)- **Diego / Evgenii**
 * Finalize views, JSON responses - **Matthew**
+* Logged-in users could DM each other in "chat" (part of WebSockets) - ***Marcos*
 
 
 #### Day 4 - January 19
@@ -39,13 +41,15 @@
 * Continue and complete the basic work from the previous day - **ALL**
 * Final integration and testing backend and frontend - **Matthew**
 * Finalize messaging(chat) screen (frontend) - **Diego / Evgenii**
+* 24 hours chat selection algorithms - **Marcos**
 
 
 
 #### Day 7 - January 22
 * Continue and complete the basic work from the previous day - **ALL**
-* A home/calendar for a logged in user - **Diego / Evgenii**
+* A home/calendar for a logged-in user - **Diego / Evgenii**
 * Review all frontend parts - **Diego**
+* Testing chat functionality - **Marcos**
 
 
 
