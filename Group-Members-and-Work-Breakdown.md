@@ -21,7 +21,7 @@
 * Continue and complete the basic work from the previous day - **ALL**
 * Main chat screen and private chat (frontend)- **Diego / Evgenii**
 * Finalize views, JSON responses - **Matthew**
-* Logged-in users could DM each other in "chat" (part of WebSockets) - ***Marcos*
+* Logged-in users could DM each other in "chat" (part of WebSockets) - ***Marcos**
 
 
 #### Day 4 - January 19
