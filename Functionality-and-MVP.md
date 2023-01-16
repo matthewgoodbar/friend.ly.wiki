@@ -1,7 +1,7 @@
 ## Functionality and MVP
 * User Authorization: sign up and log in
 * Saving a user profile data to a database
-* Chat. Create, delete, and edit chat
+* Chat. Create, delete, and edit
 * Make friends and block them
-* Display popups with suggestions from different API services based on users' interest
+* Display popups with suggestions from different API services based on chat topic
 * Production README
